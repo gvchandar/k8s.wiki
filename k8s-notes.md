@@ -1,7 +1,7 @@
 ### K8S Notes
 
 
-##### Alias setup
+###### Alias setup
 
 ```sh
 alias k=kubectl
@@ -10,7 +10,7 @@ alias h=helm
 source <(helm completion bash | sed s/helm/h/g)
 ```
 
-##### Quick pod termination
+###### Quick pod termination
 
 ```sh
 kubectl get pods --all-namespaces| grep Terminating |\
