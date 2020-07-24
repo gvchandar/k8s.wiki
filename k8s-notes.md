@@ -37,5 +37,7 @@ kubectl get pods podName -o jsonpath='{.spec.containers[*].name}'
 ```
 ###### Cheat sheet
 https://github.com/dennyzhang/cheatsheet-kubernetes-A4
+
 https://codefresh.io/kubernetes-tutorial/kubernetes-cheat-sheet/
+
 https://kubernetes.io/docs/reference/kubectl/cheatsheet/
