@@ -10,7 +10,7 @@ alias h=helm
 source <(helm completion bash | sed s/helm/h/g)
 ```
 
-#####Quick pod termination
+##### Quick pod termination
 
 ```sh
 kubectl get pods --all-namespaces| grep Terminating |\
